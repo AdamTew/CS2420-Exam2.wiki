@@ -48,7 +48,7 @@ __Properties of a good hash function:__ <a name="good-properties"></a>
 ...and a third, and a fourth, and a fifth, ... to find a better location.
 - Solution #3: Create a linked list of values that hash to this location
 
-### Linear Probing
+### Linear Probing <a name="linear-probing"></a>
 
 > Use a vacant spot in table following HASH(key) – “open” addressing means that we find an unused address and use it. 
 Evaluation 
@@ -65,20 +65,20 @@ Primary clustering is when two keys that hash onto different values compete for 
 - The bigger a cluster gets, the more likely it is that new values will hash into the cluster, and make it ever bigger
 - Clusters cause efficiency to degrade
 
-- Primary Clustering
+- Primary Clustering <a name="primary-clustering"></a>
 > is the tendency for certain open-addressing hash tables collision resolution schemes to create long sequences of filled slots.
 
-- Secondary Clustering
+- Secondary Clustering <a name="secondary-clustering"></a>
 > when different keys that hash to same locations compete for successive hash locations.
 
-### Quadratic Probing
+### Quadratic Probing <a name="quadratic-probing"></a>
 
 - Quadratic probing eliminates primary clustering, but not secondary clustering. 
 
 __Note:__ For both linear and quadratic probing, the sequences checked are key independent.
 Two different keys which hash to same location, keep competing.
 
-### Double Hashing
+### Double Hashing <a name="double-hashing"></a>
 > Have two functions, Step gives the increment for Hash. 
 
 - Define: Step(key) = 1 + key % (TABLESIZE - 2) – gives personalized increment. 
@@ -89,14 +89,14 @@ Two different keys which hash to same location, keep competing.
 - __example:__ for key = 38 and TABLESIZE = 13
 - - Each of the probe sequences visits all the table locations if the size of the table and the size of the increment are relatively prime with respect to each other. 
 
-### Bucket <a name="collisions-bucket"></a>
+### Bucket <a name="bucket"></a>
 >Another way to handle collisions is to have each entry in the hash table hold more than one (B) item. 
 
 - Each entry is called a bucket. 
 - This doesn’t really solve the problem. As soon as the bucket fills up, you still have to deal with collisions. 
 - I think it would be better to just have the original table B times as large. 
 
-### Separate Chaining <a name="collisions-separate-chaining"></a>
+### Separate Chaining <a name="separate-chaining"></a>
 >Each location in the hash table is a pointer to a linked list of things that hashed to that location. 
 
 __Advantages:__  
@@ -110,10 +110,10 @@ __Disadvantages:__
 
 >Works well, but we have the overhead of pointers. 
 
-## Rehash <a name="hash-rehash"></a>
+## Rehash <a name="rehash"></a>
 >Rehash – create a larger  (or smaller) array.  Rehash all old elements into new array.
 
-## Efficiency <a name="hash-efficiency"></a>
+## Efficiency <a name="efficiency"></a>
 > Hash tables are actually surprisingly efficient
 
 - Until the table is about 70% full, the number of probes (places looked at in the table) is typically only 2 or 3
