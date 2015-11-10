@@ -1,9 +1,9 @@
-# Priority Queue <a name="priority-queue"></a> [Instructor Notes](https://usu.instructure.com/courses/388377/files/58841559/download?wrap=1)
+<a name="priority-queue"></a> [Instructor Notes](https://usu.instructure.com/courses/388377/files/58841559/download?wrap=1)
 > Anything Greedy
 
 |Main Idea|Sub idea|Description|
 |---|---|---|
-|Non-Mergable Heaps	|[Binary Heap](#queue-binary-heap)|
+|	|[Binary Heap](#queue-binary-heap)|
 |						|[D-Heap](#queue-d-heap)|
 |Mergable Heaps	|[Leftist Heap](#queue-leftist-heap)|
 |					|[Skew Heap](#queue-skew-heap)|
