@@ -1,6 +1,6 @@
 Reading code.  Writing code. Determining complexity of algorithms.  
 
-- Hashing  
+- [Hashing](/hashing)  
 	- Primary clustering, secondary clustering, non-clustering  
 	- Characteristics of a good hash function
 	- Linear probing, quadratic probing, double hashing, separate chaining
