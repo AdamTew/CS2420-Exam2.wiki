@@ -1,5 +1,5 @@
 - [Hashing](/AdamTew/CS2420-Exam2/wiki/hashing)  
-- [Priority Queues](/AdamTew/CS2420-Exam2/wiki/priority-queue). __Algorithms for implementing__  
+- [Priority Queues](/AdamTew/CS2420-Exam2/wiki/priority-queue)
 - [Sorting](/AdamTew/CS2420-Exam2/wiki/sorting)  
 - [Union Find](/AdamTew/CS2420-Exam2/wiki/union-find)  
 - [Graphs](/AdamTew/CS2420-Exam2/wiki/graphs)
