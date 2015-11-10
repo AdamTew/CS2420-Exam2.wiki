@@ -1,4 +1,4 @@
-# Hashing <a name="hashing"></a> [Instructor Notes](https://usu.instructure.com/courses/388377/files/58790856/download?wrap=1)
+<a name="hashing"></a> [Instructor Notes](https://usu.instructure.com/courses/388377/files/58790856/download?wrap=1)
 
 |Hashing|Concepts|
 |---|---|
@@ -32,7 +32,7 @@ unsigned int  hash(string key)
 }
 ~~~
 
-__Properties of a good hash function:__  
+__Properties of a good hash function:__ <a name="hashing-properties"></a> 
 - Minimize collisions  
 - Fast to compute  
 - Scatter data evenly through hash table. Data may have patterns to them.  
