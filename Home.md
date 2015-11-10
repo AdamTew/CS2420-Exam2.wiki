@@ -1,5 +1,3 @@
-# Topics
-
 Reading code.  Writing code. Determining complexity of algorithms.  
 
 - Hashing  
@@ -26,20 +24,3 @@ Reading code.  Writing code. Determining complexity of algorithms.
 	- Directed, undirected, bipartite, weighted, connected/unconnected
 	- Depth first traversal, breadth first traversal, visited flag
 	- Adjacency matrix, adjacency list
-
-
-
-# Exam II
-
-|Topics|Sub Topics|
-|---|---|
-|[Hashing](#hashing)|[Hash Function](#hash-function)|
-|						|[Collisions](#hash-collisions)|
-|						|[Rehash](#hash-rehash)|
-|						|[Efficiency](#hash-efficiency)|
-|						|[Deletions](#hash-deletions)|
-|						|[Cuckoo](#hash-cuckoo)|
-|[Priority Queue](#priority-queue)
-|[Sorting](#sorting)|
-|[Union Find](#union-find)|
-|[Graphing](#graphing)|
