@@ -5,9 +5,9 @@
 |			|Linear probing, quadratic probing, double hashing, separate chaining
 |			|Rehashing
 |[Priority Queues](/AdamTew/CS2420-Exam2/wiki/priority-queue) __Algorithms for implementing__	|Heap as an array
-|					|Leftist heap
-|					|Skew heap
-|					|Binomial queue
+|					|[Leftist heap](/AdamTew/CS2420-Exam2/wiki/priority-queue#queue-leftist-heap)
+|					|[Skew heap](/AdamTew/CS2420-Exam2/wiki/priority-queue#queue-skew-heap)
+|					|[Binomial queue](/AdamTew/CS2420-Exam2/wiki/priority-queue#queue-binary-heap)
 |[Sorting](/AdamTew/CS2420-Exam2/wiki/sorting)	|Stability, adaptive, complexity
 |			|Bubble, insertion, selection, shell
 |			|Quicksort, mergesort, heap sort
