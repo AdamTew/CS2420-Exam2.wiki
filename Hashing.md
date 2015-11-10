@@ -39,7 +39,7 @@ __Properties of a good hash function:__ <a name="good-properties"></a>
 - Uses all bits of the key – generally helps in scattering non-random data  
 - If mod is used, base should be prime  
 
-## Collisions <a name="hash-collisions"></a>
+## Collisions <a name="collisions"></a>
 
 >When two values hash to the same array location, this is called a collision
 
@@ -110,7 +110,7 @@ __Disadvantages:__
 
 >Works well, but we have the overhead of pointers. 
 
-## Rehash <a name="rehash"></a>
+## Rehashing <a name="rehashing"></a>
 >Rehash – create a larger  (or smaller) array.  Rehash all old elements into new array.
 
 ## Efficiency <a name="efficiency"></a>
