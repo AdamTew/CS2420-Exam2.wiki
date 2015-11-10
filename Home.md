@@ -2,7 +2,7 @@ Reading code.  Writing code. Determining complexity of algorithms.
 
 - [Hashing](/AdamTew/CS2420-Exam2/wiki/hashing)  
 	- Primary clustering, secondary clustering, non-clustering  
-	- Characteristics of a good hash function
+	- [Characteristics of a good hash function](/AdamTew/CS2420-Exam2/wiki/hashing#good-properties)
 	- Linear probing, quadratic probing, double hashing, separate chaining
         Rehashing
 - [Priority Queues](/AdamTew/CS2420-Exam2/wiki/priority-queue). __Algorithms for implementing__  
