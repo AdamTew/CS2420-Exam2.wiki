@@ -32,7 +32,7 @@ unsigned int  hash(string key)
 }
 ~~~
 
-__Properties of a good hash function:__ <a name="hashing-properties"></a> 
+__Properties of a good hash function:__ <a name="good-properties></a> 
 - Minimize collisions  
 - Fast to compute  
 - Scatter data evenly through hash table. Data may have patterns to them.  
