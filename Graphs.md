@@ -1,5 +1,3 @@
-## Graphing <a name="graphing"></a>
-
 - nodes
 - relationships (Arcs/edges)
 - child is called successor
