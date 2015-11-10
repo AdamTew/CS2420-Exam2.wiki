@@ -1,9 +1,9 @@
 |Topic|Sub Topic|
 |---|---|
-|[Hashing](/AdamTew/CS2420-Exam2/wiki/hashing)	|Primary clustering, secondary clustering, non-clustering|
+|[Hashing](/AdamTew/CS2420-Exam2/wiki/hashing)	|[Primary clustering](/AdamTew/CS2420-Exam2/wiki/hashing#primary-clustering), [secondary clustering](/AdamTew/CS2420-Exam2/wiki/hashing#secondary-clustering), [non-clustering](/AdamTew/CS2420-Exam2/wiki/hashing#non-clustering)|
 |			|[Characteristics of a good hash function](/AdamTew/CS2420-Exam2/wiki/hashing#good-properties)|
-|			|Linear probing, quadratic probing, double hashing, separate chaining
-|			|Rehashing
+|			|Linear probing](/AdamTew/CS2420-Exam2/wiki/hashing#linear-probing), [quadratic probing](/AdamTew/CS2420-Exam2/wiki/hashing#linear-probing), [double hashing](/AdamTew/CS2420-Exam2/wiki/hashing#double-hashing), [separate chaining](/AdamTew/CS2420-Exam2/wiki/hashing#separate-chaining)
+|			|[Rehashing](/AdamTew/CS2420-Exam2/wiki/hashing#rehashing)
 |[Priority Queues](/AdamTew/CS2420-Exam2/wiki/priority-queue) __Algorithms for implementing__	|Heap as an array
 |					|[Leftist heap](/AdamTew/CS2420-Exam2/wiki/priority-queue#queue-leftist-heap)
 |					|[Skew heap](/AdamTew/CS2420-Exam2/wiki/priority-queue#queue-skew-heap)
