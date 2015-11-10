@@ -1,4 +1,4 @@
-# Sorting <a name="sorting"></a> [Instructor Notes](https://usu.instructure.com/courses/388377/files/58888554/download?wrap=1)
+<a name="sorting"></a> [Instructor Notes](https://usu.instructure.com/courses/388377/files/58888554/download?wrap=1)
   
 |Main Idea|Sub Idea|Complexity|Adaptive|Stable|in-Place|
 |---|---|---|---|---|---|
