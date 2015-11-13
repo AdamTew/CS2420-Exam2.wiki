@@ -50,7 +50,7 @@
 |---|---|---|---|---|
 |Quicksort|
 |Shell|O(n^1/2) - O(nlogn)|Adaptive|not stable
-|Heap|Ologn)|Not adaptive|Not stable|in-place
+|Heap|O(nlogn)|Not adaptive|Not stable|in-place
 |Merge|O(nlogn)|Not adaptive|Stable
 
 ## Quicksort
